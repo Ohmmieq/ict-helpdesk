@@ -1,0 +1,1 @@
+Database — NEVER commit this (contains passwords)*.db*.sqlite*.sqlite3database.dbUser uploadspublic/uploads/Debug files — delete before pushingpublic/debug.phpEnvironment / config.envconfig.local.phpOS files.DS_StoreThumbs.dbdesktop.iniEditor files.vscode/.idea/*.suo*.userPHP logs*.logerror_log
